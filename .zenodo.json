@@ -1,0 +1,29 @@
+{
+  "title": "GRAM: GBHI Resource Allocation Model",
+  "description": "A microsimulation model for cognitive impairment progression and intervention evaluation in aging populations. GRAM simulates individual trajectories through cognitive health states (Healthy → MCI → Mild/Moderate/Severe Dementia → Death) and supports natural history simulation, screening/diagnostic interventions, treatment interventions, and cost-effectiveness analysis.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Maya, Sigal",
+      "affiliation": "University of California, San Francisco",
+      "orcid": "0000-0002-3282-8297"
+    }
+  ],
+  "keywords": [
+    "microsimulation",
+    "cognitive impairment",
+    "dementia",
+    "health economics",
+    "cost-effectiveness analysis",
+    "alzheimers disease",
+    "mild cognitive impairment",
+    "R"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sigalm/GRAM-public",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
