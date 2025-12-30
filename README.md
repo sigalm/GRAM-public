@@ -1,5 +1,7 @@
 # GRAM: GBHI Resource Allocation Model
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18100887.svg)](https://doi.org/10.5281/zenodo.18100887)
+
 A microsimulation model for cognitive impairment progression and intervention evaluation in aging populations.
 
 ## Quick Start
@@ -73,6 +75,14 @@ install.packages(c("tidyverse", "scales"))
 
 # Output formatting (optional, for tables/plots)
 install.packages(c("flextable", "patchwork"))
+```
+
+## Citation
+
+If you use GRAM in your research, please cite:
+
+```
+Maya, S. (2025). GRAM: GBHI Resource Allocation Model (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.18100887
 ```
 
 ## Contact
