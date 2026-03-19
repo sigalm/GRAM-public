@@ -118,7 +118,7 @@ f.qaly_cost <- function(a.out, l.inputs) {
   a.out[,"COST_test",] <- COST_test
   a.out[,"COST_fu",] <- COST_pet + COST_np
   a.out[,"COST_tx",] <- COST_tx
-  a.out[,"COST_tx2"] <- COST_tx2
+  a.out[,"COST_tx2",] <- COST_tx2
   a.out[,"COST_care",] <- COST_care0 + COST_care1 + COST_care2
   
   # return
